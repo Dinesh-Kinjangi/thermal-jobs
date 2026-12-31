@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "greenhouse:lucidmotors",
+    "kind": "greenhouse",
+    "token": "lucidmotors",
+    "name": "Lucid Motors",
+    "region": "us",
+    "sector": "EV"
+  },
+  {
+    "id": "greenhouse:rocketlab",
+    "kind": "greenhouse",
+    "token": "rocketlab",
+    "name": "Rocket Lab",
+    "region": "all",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:relativity",
+    "kind": "greenhouse",
+    "token": "relativity",
+    "name": "Relativity Space",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:waymo",
+    "kind": "greenhouse",
+    "token": "waymo",
+    "name": "Waymo",
+    "region": "us",
+    "sector": "autonomy"
+  },
+  {
+    "id": "greenhouse:motional",
+    "kind": "greenhouse",
+    "token": "motional",
+    "name": "Motional",
+    "region": "us",
+    "sector": "autonomy"
+  },
+  {
+    "id": "greenhouse:nuro",
+    "kind": "greenhouse",
+    "token": "nuro",
+    "name": "Nuro",
+    "region": "us",
+    "sector": "autonomy"
+  },
+  {
+    "id": "greenhouse:coreweave",
+    "kind": "greenhouse",
+    "token": "coreweave",
+    "name": "CoreWeave",
+    "region": "all",
+    "sector": "AI infrastructure"
+  },
+  {
+    "id": "greenhouse:asteralabs",
+    "kind": "greenhouse",
+    "token": "asteralabs",
+    "name": "Astera Labs",
+    "region": "us",
+    "sector": "semiconductors"
+  },
+  {
+    "id": "greenhouse:lightmatter",
+    "kind": "greenhouse",
+    "token": "lightmatter",
+    "name": "Lightmatter",
+    "region": "us",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "greenhouse:tenstorrent",
+    "kind": "greenhouse",
+    "token": "tenstorrent",
+    "name": "Tenstorrent",
+    "region": "all",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "greenhouse:sambanovasystems",
+    "kind": "greenhouse",
+    "token": "sambanovasystems",
+    "name": "SambaNova",
+    "region": "us",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "greenhouse:redwoodmaterials",
+    "kind": "greenhouse",
+    "token": "redwoodmaterials",
+    "name": "Redwood Materials",
+    "region": "us",
+    "sector": "batteries"
+  },
+  {
+    "id": "greenhouse:oklo",
+    "kind": "greenhouse",
+    "token": "oklo",
+    "name": "Oklo",
+    "region": "us",
+    "sector": "energy"
+  },
+  {
+    "id": "greenhouse:solidpower",
+    "kind": "greenhouse",
+    "token": "solidpower",
+    "name": "Solid Power",
+    "region": "us",
+    "sector": "batteries"
+  },
+  {
+    "id": "greenhouse:vast",
+    "kind": "greenhouse",
+    "token": "vast",
+    "name": "Vast",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:andurilindustries",
+    "kind": "greenhouse",
+    "token": "andurilindustries",
+    "name": "Anduril",
+    "region": "us",
+    "sector": "defense"
+  },
+  {
+    "id": "greenhouse:spacex",
+    "kind": "greenhouse",
+    "token": "spacex",
+    "name": "SpaceX",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:anthropic",
+    "kind": "greenhouse",
+    "token": "anthropic",
+    "name": "Anthropic",
+    "region": "us",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "greenhouse:figureai",
+    "kind": "greenhouse",
+    "token": "figureai",
+    "name": "Figure AI",
+    "region": "us",
+    "sector": "robotics"
+  },
+  {
+    "id": "greenhouse:apptronik",
+    "kind": "greenhouse",
+    "token": "apptronik",
+    "name": "Apptronik",
+    "region": "us",
+    "sector": "robotics"
+  },
+  {
+    "id": "greenhouse:neuralink",
+    "kind": "greenhouse",
+    "token": "neuralink",
+    "name": "Neuralink",
+    "region": "us",
+    "sector": "hardware"
+  },
+  {
+    "id": "greenhouse:archer56",
+    "kind": "greenhouse",
+    "token": "archer56",
+    "name": "Archer Aviation",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:electraaero",
+    "kind": "greenhouse",
+    "token": "electraaero",
+    "name": "Electra",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:flyzipline",
+    "kind": "greenhouse",
+    "token": "flyzipline",
+    "name": "Zipline",
+    "region": "all",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:ionq",
+    "kind": "greenhouse",
+    "token": "ionq",
+    "name": "IonQ",
+    "region": "us",
+    "sector": "quantum"
+  },
+  {
+    "id": "greenhouse:psiquantum",
+    "kind": "greenhouse",
+    "token": "psiquantum",
+    "name": "PsiQuantum",
+    "region": "all",
+    "sector": "quantum"
+  },
+  {
+    "id": "greenhouse:vardaspace",
+    "kind": "greenhouse",
+    "token": "vardaspace",
+    "name": "Varda",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:axiom",
+    "kind": "greenhouse",
+    "token": "axiom",
+    "name": "Axiom Space",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:sesai",
+    "kind": "greenhouse",
+    "token": "sesai",
+    "name": "SES AI",
+    "region": "all",
+    "sector": "batteries"
+  },
+  {
+    "id": "greenhouse:silananotechnologies",
+    "kind": "greenhouse",
+    "token": "silananotechnologies",
+    "name": "Sila",
+    "region": "us",
+    "sector": "batteries"
+  },
+  {
+    "id": "greenhouse:formlabs",
+    "kind": "greenhouse",
+    "token": "formlabs",
+    "name": "Formlabs",
+    "region": "us",
+    "sector": "hardware"
+  },
+  {
+    "id": "greenhouse:samsara",
+    "kind": "greenhouse",
+    "token": "samsara",
+    "name": "Samsara",
+    "region": "us",
+    "sector": "hardware"
+  },
+  {
+    "id": "greenhouse:verkada",
+    "kind": "greenhouse",
+    "token": "verkada",
+    "name": "Verkada",
+    "region": "us",
+    "sector": "hardware"
+  },
+  {
+    "id": "greenhouse:group14",
+    "kind": "greenhouse",
+    "token": "group14",
+    "name": "Group14",
+    "region": "us",
+    "sector": "batteries"
+  },
+  {
+    "id": "greenhouse:factorialenergy",
+    "kind": "greenhouse",
+    "token": "factorialenergy",
+    "name": "Factorial Energy",
+    "region": "us",
+    "sector": "batteries"
+  },
+  {
+    "id": "greenhouse:kodiak",
+    "kind": "greenhouse",
+    "token": "kodiak",
+    "name": "Kodiak",
+    "region": "us",
+    "sector": "autonomy"
+  },
+  {
+    "id": "greenhouse:agilityrobotics",
+    "kind": "greenhouse",
+    "token": "agilityrobotics",
+    "name": "Agility Robotics",
+    "region": "us",
+    "sector": "robotics"
+  },
+  {
+    "id": "greenhouse:machindustries",
+    "kind": "greenhouse",
+    "token": "machindustries",
+    "name": "Mach Industries",
+    "region": "us",
+    "sector": "defense"
+  },
+  {
+    "id": "greenhouse:epirus",
+    "kind": "greenhouse",
+    "token": "epirus",
+    "name": "Epirus",
+    "region": "us",
+    "sector": "defense"
+  },
+  {
+    "id": "greenhouse:hut8",
+    "kind": "greenhouse",
+    "token": "hut8",
+    "name": "Hut 8",
+    "region": "us",
+    "sector": "data centers"
+  },
+  {
+    "id": "greenhouse:astranis",
+    "kind": "greenhouse",
+    "token": "astranis",
+    "name": "Astranis",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:planetlabs",
+    "kind": "greenhouse",
+    "token": "planetlabs",
+    "name": "Planet",
+    "region": "all",
+    "sector": "aerospace"
+  },
+  {
+    "id": "ashby:cerebras",
+    "kind": "ashby",
+    "token": "cerebras",
+    "name": "Cerebras",
+    "region": "us",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "ashby:crusoe",
+    "kind": "ashby",
+    "token": "crusoe",
+    "name": "Crusoe",
+    "region": "us",
+    "sector": "data centers"
+  },
+  {
+    "id": "ashby:lambda",
+    "kind": "ashby",
+    "token": "lambda",
+    "name": "Lambda",
+    "region": "us",
+    "sector": "AI infrastructure"
+  },
+  {
+    "id": "ashby:etched",
+    "kind": "ashby",
+    "token": "etched",
+    "name": "Etched",
+    "region": "us",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "ashby:helion",
+    "kind": "ashby",
+    "token": "helion",
+    "name": "Helion",
+    "region": "us",
+    "sector": "fusion"
+  },
+  {
+    "id": "ashby:formenergy",
+    "kind": "ashby",
+    "token": "formenergy",
+    "name": "Form Energy",
+    "region": "us",
+    "sector": "energy"
+  },
+  {
+    "id": "ashby:skydio",
+    "kind": "ashby",
+    "token": "skydio",
+    "name": "Skydio",
+    "region": "us",
+    "sector": "robotics"
+  },
+  {
+    "id": "ashby:radiant",
+    "kind": "ashby",
+    "token": "radiant",
+    "name": "Radiant",
+    "region": "us",
+    "sector": "energy"
+  },
+  {
+    "id": "ashby:1x",
+    "kind": "ashby",
+    "token": "1x",
+    "name": "1X",
+    "region": "all",
+    "sector": "robotics"
+  },
+  {
+    "id": "ashby:openai",
+    "kind": "ashby",
+    "token": "openai",
+    "name": "OpenAI",
+    "region": "us",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "ashby:saronic",
+    "kind": "ashby",
+    "token": "saronic",
+    "name": "Saronic",
+    "region": "us",
+    "sector": "defense"
+  },
+  {
+    "id": "ashby:physicalintelligence",
+    "kind": "ashby",
+    "token": "physicalintelligence",
+    "name": "Physical Intelligence",
+    "region": "us",
+    "sector": "robotics"
+  },
+  {
+    "id": "ashby:whoop",
+    "kind": "ashby",
+    "token": "whoop",
+    "name": "Whoop",
+    "region": "us",
+    "sector": "hardware"
+  },
+  {
+    "id": "lever:zoox",
+    "kind": "lever",
+    "token": "zoox",
+    "name": "Zoox",
+    "region": "us",
+    "sector": "autonomy"
+  },
+  {
+    "id": "amazon:thermal",
+    "kind": "amazon",
+    "token": "thermal",
+    "name": "Amazon",
+    "region": "all",
+    "sector": "hyperscaler"
+  },
+  {
+    "id": "greenhouse:nebius",
+    "kind": "greenhouse",
+    "token": "nebius",
+    "name": "Nebius",
+    "region": "all",
+    "sector": "AI infrastructure"
+  },
+  {
+    "id": "greenhouse:graphcore",
+    "kind": "greenhouse",
+    "token": "graphcore",
+    "name": "Graphcore",
+    "region": "all",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "greenhouse:marvelfusion",
+    "kind": "greenhouse",
+    "token": "marvelfusion",
+    "name": "Marvel Fusion",
+    "region": "europe",
+    "sector": "fusion"
+  },
+  {
+    "id": "greenhouse:canonical",
+    "kind": "greenhouse",
+    "token": "canonical",
+    "name": "Canonical",
+    "region": "europe",
+    "sector": "hardware"
+  },
+  {
+    "id": "greenhouse:submer",
+    "kind": "greenhouse",
+    "token": "submer",
+    "name": "Submer",
+    "region": "both",
+    "sector": "data center cooling"
+  },
+  {
+    "id": "greenhouse:isaraerospace",
+    "kind": "greenhouse",
+    "token": "isaraerospace",
+    "name": "Isar Aerospace",
+    "region": "europe",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:riverlane",
+    "kind": "greenhouse",
+    "token": "riverlane",
+    "name": "Riverlane",
+    "region": "europe",
+    "sector": "quantum"
+  },
+  {
+    "id": "greenhouse:asm",
+    "kind": "greenhouse",
+    "token": "asm",
+    "name": "ASM International",
+    "region": "all",
+    "sector": "semiconductors"
+  },
+  {
+    "id": "greenhouse:helsing",
+    "kind": "greenhouse",
+    "token": "helsing",
+    "name": "Helsing",
+    "region": "europe",
+    "sector": "defense"
+  },
+  {
+    "id": "ashby:wayve",
+    "kind": "ashby",
+    "token": "wayve",
+    "name": "Wayve",
+    "region": "europe",
+    "sector": "autonomy"
+  },
+  {
+    "id": "ashby:helsing",
+    "kind": "ashby",
+    "token": "helsing",
+    "name": "Helsing",
+    "region": "europe",
+    "sector": "defense"
+  },
+  {
+    "id": "ashby:oxa",
+    "kind": "ashby",
+    "token": "oxa",
+    "name": "Oxa",
+    "region": "europe",
+    "sector": "autonomy"
+  },
+  {
+    "id": "ashby:axelera",
+    "kind": "ashby",
+    "token": "axelera",
+    "name": "Axelera AI",
+    "region": "europe",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "lever:iqm",
+    "kind": "lever",
+    "token": "iqm",
+    "name": "IQM",
+    "region": "europe",
+    "sector": "quantum"
+  },
+  {
+    "id": "teamtailor:iqm",
+    "kind": "teamtailor",
+    "token": "iqm",
+    "name": "IQM",
+    "region": "europe",
+    "sector": "quantum"
+  },
+  {
+    "id": "teamtailor:pasqal",
+    "kind": "teamtailor",
+    "token": "pasqal",
+    "name": "Pasqal",
+    "region": "europe",
+    "sector": "quantum"
+  },
+  {
+    "id": "workable:quandela",
+    "kind": "workable",
+    "token": "quandela",
+    "name": "Quandela",
+    "region": "europe",
+    "sector": "quantum"
+  },
+  {
+    "id": "personio:eleqtron",
+    "kind": "personio",
+    "token": "eleqtron",
+    "name": "eleQtron",
+    "region": "europe",
+    "sector": "quantum"
+  },
+  {
+    "id": "personio:kiutra",
+    "kind": "personio",
+    "token": "kiutra",
+    "name": "kiutra",
+    "region": "europe",
+    "sector": "quantum"
+  },
+  {
+    "id": "smartrecruiters:BoschGroup",
+    "kind": "smartrecruiters",
+    "token": "BoschGroup",
+    "name": "Bosch",
+    "region": "all",
+    "sector": "automotive"
+  },
+  {
+    "id": "smartrecruiters:Continental",
+    "kind": "smartrecruiters",
+    "token": "Continental",
+    "name": "Continental",
+    "region": "europe",
+    "sector": "automotive"
+  },
+  {
+    "id": "smartrecruiters:WesternDigital",
+    "kind": "smartrecruiters",
+    "token": "WesternDigital",
+    "name": "Western Digital",
+    "region": "all",
+    "sector": "semiconductors"
+  },
+  {
+    "id": "arbeitnow:europe",
+    "kind": "arbeitnow",
+    "token": "europe",
+    "name": "Arbeitnow Europe feed",
+    "region": "europe",
+    "sector": "aggregator"
+  },
+  {
+    "id": "workday:nvidia",
+    "kind": "workday",
+    "token": "nvidia",
+    "name": "NVIDIA",
+    "region": "all",
+    "sector": "AI hardware",
+    "workday": {
+      "host": "nvidia.wd5.myworkdayjobs.com",
+      "tenant": "nvidia",
+      "site": "NVIDIAExternalCareerSite"
+    }
+  },
+  {
+    "id": "workday:asml",
+    "kind": "workday",
+    "token": "asml",
+    "name": "ASML",
+    "region": "europe",
+    "sector": "semiconductors",
+    "workday": {
+      "host": "asml.wd3.myworkdayjobs.com",
+      "tenant": "asml",
+      "site": "ASMLEXT1"
+    }
+  },
+  {
+    "id": "workday:nxp",
+    "kind": "workday",
+    "token": "nxp",
+    "name": "NXP",
+    "region": "all",
+    "sector": "semiconductors",
+    "workday": {
+      "host": "nxp.myworkdayjobs.com",
+      "tenant": "nxp",
+      "site": "careers"
+    }
+  },
+  {
+    "id": "ashby:the-exploration-company",
+    "kind": "ashby",
+    "token": "the-exploration-company",
+    "name": "The Exploration Company",
+    "region": "europe",
+    "sector": "aerospace"
+  },
+  {
+    "id": "ashby:proxima",
+    "kind": "ashby",
+    "token": "proxima",
+    "name": "Proxima Fusion",
+    "region": "europe",
+    "sector": "fusion"
+  },
+  {
+    "id": "teamtailor:proxima",
+    "kind": "teamtailor",
+    "token": "proxima",
+    "name": "Proxima Fusion",
+    "region": "europe",
+    "sector": "fusion"
+  },
+  {
+    "id": "ashby:vesoma",
+    "kind": "ashby",
+    "token": "vesoma",
+    "name": "Vesoma",
+    "region": "europe",
+    "sector": "robotics"
+  },
+  {
+    "id": "ashby:iceye",
+    "kind": "ashby",
+    "token": "iceye",
+    "name": "ICEYE",
+    "region": "europe",
+    "sector": "aerospace"
+  },
+  {
+    "id": "workable:tokamak-energy",
+    "kind": "workable",
+    "token": "tokamak-energy",
+    "name": "Tokamak Energy",
+    "region": "europe",
+    "sector": "fusion"
+  },
+  {
+    "id": "teamtailor:polestar",
+    "kind": "teamtailor",
+    "token": "polestar",
+    "name": "Polestar",
+    "region": "europe",
+    "sector": "EV"
+  },
+  {
+    "id": "successfactors:ericsson",
+    "kind": "successfactors",
+    "token": "Ericsson",
+    "name": "Ericsson",
+    "region": "all",
+    "sector": "telecom hardware",
+    "successfactors": {
+      "host": "career2.successfactors.eu",
+      "company": "Ericsson"
+    }
+  },
+  {
+    "id": "successfactors:bmw",
+    "kind": "successfactors",
+    "token": "bmwag",
+    "name": "BMW",
+    "region": "europe",
+    "sector": "automotive",
+    "successfactors": {
+      "host": "career5.successfactors.eu",
+      "company": "bmwag"
+    }
+  },
+  {
+    "id": "jobs2web:danfoss",
+    "kind": "jobs2web",
+    "token": "danfoss",
+    "name": "Danfoss",
+    "region": "all",
+    "sector": "cooling",
+    "jobs2web": {
+      "baseUrl": "https://jobs.danfoss.com"
+    }
+  },
+  {
+    "id": "jobs2web:vestas",
+    "kind": "jobs2web",
+    "token": "vestas",
+    "name": "Vestas",
+    "region": "all",
+    "sector": "energy",
+    "jobs2web": {
+      "baseUrl": "https://careers.vestas.com"
+    }
+  },
+  {
+    "id": "jobs2web:volvocars",
+    "kind": "jobs2web",
+    "token": "volvocars",
+    "name": "Volvo Cars",
+    "region": "europe",
+    "sector": "automotive",
+    "jobs2web": {
+      "baseUrl": "https://jobs.volvocars.com"
+    }
+  },
+  {
+    "id": "jobs2web:volvogroup",
+    "kind": "jobs2web",
+    "token": "volvogroup",
+    "name": "Volvo Group",
+    "region": "all",
+    "sector": "automotive",
+    "jobs2web": {
+      "baseUrl": "https://jobs.volvogroup.com"
+    }
+  },
+  {
+    "id": "jobs2web:rimac",
+    "kind": "jobs2web",
+    "token": "rimac",
+    "name": "Rimac",
+    "region": "europe",
+    "sector": "EV",
+    "jobs2web": {
+      "baseUrl": "https://careers.rimac-automobili.com"
+    }
+  },
+  {
+    "id": "workday:airbus",
+    "kind": "workday",
+    "token": "airbus",
+    "name": "Airbus",
+    "region": "all",
+    "sector": "aerospace",
+    "workday": {
+      "host": "ag.wd3.myworkdayjobs.com",
+      "tenant": "ag",
+      "site": "Airbus"
+    }
+  },
+  {
+    "id": "workday:equinix",
+    "kind": "workday",
+    "token": "equinix",
+    "name": "Equinix",
+    "region": "all",
+    "sector": "data centers",
+    "workday": {
+      "host": "equinix.wd1.myworkdayjobs.com",
+      "tenant": "equinix",
+      "site": "external"
+    }
+  },
+  {
+    "id": "workday:alfalaval",
+    "kind": "workday",
+    "token": "alfalaval",
+    "name": "Alfa Laval",
+    "region": "all",
+    "sector": "heat transfer",
+    "workday": {
+      "host": "alfalaval.wd3.myworkdayjobs.com",
+      "tenant": "alfalaval",
+      "site": "Alfa_Laval_jobs"
+    }
+  },
+  {
+    "id": "workday:rollsroyce",
+    "kind": "workday",
+    "token": "rollsroyce",
+    "name": "Rolls-Royce",
+    "region": "all",
+    "sector": "aerospace",
+    "workday": {
+      "host": "rollsroyce.wd3.myworkdayjobs.com",
+      "tenant": "rollsroyce",
+      "site": "professional"
+    }
+  },
+  {
+    "id": "workday:abb",
+    "kind": "workday",
+    "token": "abb",
+    "name": "ABB",
+    "region": "all",
+    "sector": "power electronics",
+    "workday": {
+      "host": "abb.wd3.myworkdayjobs.com",
+      "tenant": "abb",
+      "site": "external_career_page"
+    }
+  },
+  {
+    "id": "workday:hitachi",
+    "kind": "workday",
+    "token": "hitachi",
+    "name": "Hitachi",
+    "region": "all",
+    "sector": "energy",
+    "workday": {
+      "host": "hitachi.wd1.myworkdayjobs.com",
+      "tenant": "hitachi",
+      "site": "hitachi"
+    }
+  },
+  {
+    "id": "workday:nvent",
+    "kind": "workday",
+    "token": "nvent",
+    "name": "nVent",
+    "region": "all",
+    "sector": "electronics cooling",
+    "workday": {
+      "host": "nvent.wd5.myworkdayjobs.com",
+      "tenant": "nvent",
+      "site": "nVent"
+    }
+  },
+  {
+    "id": "workday:philips",
+    "kind": "workday",
+    "token": "philips",
+    "name": "Philips",
+    "region": "all",
+    "sector": "hardware",
+    "workday": {
+      "host": "philips.wd3.myworkdayjobs.com",
+      "tenant": "philips",
+      "site": "jobs-and-careers"
+    }
+  },
+  {
+    "id": "greenhouse:trueanomalyinc",
+    "kind": "greenhouse",
+    "token": "trueanomalyinc",
+    "name": "True Anomaly",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:hyliion",
+    "kind": "greenhouse",
+    "token": "hyliion",
+    "name": "Hyliion",
+    "region": "us",
+    "sector": "EV"
+  },
+  {
+    "id": "greenhouse:flex",
+    "kind": "greenhouse",
+    "token": "flex",
+    "name": "Flex",
+    "region": "all",
+    "sector": "hardware"
+  },
+  {
+    "id": "greenhouse:divergent",
+    "kind": "greenhouse",
+    "token": "divergent",
+    "name": "Divergent",
+    "region": "us",
+    "sector": "automotive"
+  },
+  {
+    "id": "greenhouse:blacksky",
+    "kind": "greenhouse",
+    "token": "blacksky",
+    "name": "BlackSky",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:wing",
+    "kind": "greenhouse",
+    "token": "wing",
+    "name": "Wing",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "greenhouse:regent",
+    "kind": "greenhouse",
+    "token": "regent",
+    "name": "REGENT",
+    "region": "us",
+    "sector": "aerospace"
+  },
+  {
+    "id": "ashby:d-matrix",
+    "kind": "ashby",
+    "token": "d-matrix",
+    "name": "d-Matrix",
+    "region": "us",
+    "sector": "AI hardware"
+  },
+  {
+    "id": "ashby:sandboxaq",
+    "kind": "ashby",
+    "token": "sandboxaq",
+    "name": "SandboxAQ",
+    "region": "us",
+    "sector": "quantum"
+  },
+  {
+    "id": "jobs2web:celestica",
+    "kind": "jobs2web",
+    "token": "celestica",
+    "name": "Celestica",
+    "region": "all",
+    "sector": "hardware",
+    "jobs2web": {
+      "baseUrl": "https://careers.celestica.com"
+    }
+  },
+  {
+    "id": "jobs2web:bombardier",
+    "kind": "jobs2web",
+    "token": "bombardier",
+    "name": "Bombardier",
+    "region": "canada",
+    "sector": "aerospace",
+    "jobs2web": {
+      "baseUrl": "https://jobs.bombardier.com"
+    }
+  },
+  {
+    "id": "workday:ecolab",
+    "kind": "workday",
+    "token": "ecolab",
+    "name": "Ecolab / CoolIT",
+    "region": "all",
+    "sector": "liquid cooling",
+    "workday": {
+      "host": "ecolab.wd1.myworkdayjobs.com",
+      "tenant": "ecolab",
+      "site": "Ecolab_External"
+    }
+  },
+  {
+    "id": "workday:amd",
+    "kind": "workday",
+    "token": "amd",
+    "name": "AMD",
+    "region": "all",
+    "sector": "semiconductors",
+    "workday": {
+      "host": "amd.wd1.myworkdayjobs.com",
+      "tenant": "amd",
+      "site": "External"
+    }
+  },
+  {
+    "id": "workday:rtx",
+    "kind": "workday",
+    "token": "rtx",
+    "name": "RTX / Pratt & Whitney",
+    "region": "all",
+    "sector": "aerospace",
+    "workday": {
+      "host": "globalhr.wd5.myworkdayjobs.com",
+      "tenant": "globalhr",
+      "site": "REC_RTX_Ext_Gateway"
+    }
+  },
+  {
+    "id": "workday:ciena",
+    "kind": "workday",
+    "token": "ciena",
+    "name": "Ciena",
+    "region": "all",
+    "sector": "telecom hardware",
+    "workday": {
+      "host": "ciena.wd5.myworkdayjobs.com",
+      "tenant": "ciena",
+      "site": "Careers"
+    }
+  },
+  {
+    "id": "lever:waabi",
+    "kind": "lever",
+    "token": "waabi",
+    "name": "Waabi",
+    "region": "canada",
+    "sector": "autonomy"
+  }
+]

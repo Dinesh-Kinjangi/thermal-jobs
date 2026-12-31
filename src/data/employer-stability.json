@@ -1,0 +1,335 @@
+{
+  "note": "Curated stability tags. Unknown is used when a source was not recorded. Growing-field boosts apply only when the employer sector is one of: AI and data center cooling, semiconductors, power electronics and energy, EV and batteries, aerospace.",
+  "employers": {
+    "abb": {
+      "tag": "large-established",
+      "field": "power electronics and energy",
+      "source": "https://global.abb/group/en/investors",
+      "evidence": "ABB investor relations; publicly listed."
+    },
+    "airbus": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://www.airbus.com/en/investors",
+      "evidence": "Airbus investor relations; publicly listed."
+    },
+    "alfa laval": {
+      "tag": "large-established",
+      "field": "power electronics and energy",
+      "source": "https://www.alfalaval.com/investors/",
+      "evidence": "Alfa Laval investor relations; publicly listed."
+    },
+    "amazon": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://ir.aboutamazon.com/",
+      "evidence": "Amazon investor relations; publicly listed."
+    },
+    "amd": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://ir.amd.com/",
+      "evidence": "AMD investor relations; publicly listed."
+    },
+    "anduril": {
+      "tag": "funded-growth",
+      "field": "aerospace",
+      "source": "https://www.anduril.com/news/anduril-announces-usd5b-series-h-raise",
+      "evidence": "Anduril announced a Series H raise on 13 May 2026 and remains a private company."
+    },
+    "archer aviation": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://investors.archer.com/",
+      "evidence": "Archer Aviation investor relations; publicly listed."
+    },
+    "asm international": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://www.asm.com/investors",
+      "evidence": "ASM International investor relations; publicly listed."
+    },
+    "asml": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://www.asml.com/en/investors",
+      "evidence": "ASML investor relations; publicly listed."
+    },
+    "astera labs": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://ir.asteralabs.com/",
+      "evidence": "Astera Labs investor relations; publicly listed."
+    },
+    "blacksky": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://ir.blacksky.com/",
+      "evidence": "BlackSky investor relations; publicly listed."
+    },
+    "bmw": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://www.bmwgroup.com/en/investor-relations.html",
+      "evidence": "BMW Group investor relations; publicly listed."
+    },
+    "bombardier": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://bombardier.com/en/investors",
+      "evidence": "Bombardier investor relations; publicly listed."
+    },
+    "bosch": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://www.bosch.com/company/",
+      "evidence": "Bosch company page describes the Bosch Group as a long-established global supplier."
+    },
+    "canonical": {
+      "tag": "established-mid-size",
+      "field": "",
+      "source": "https://canonical.com/company",
+      "evidence": "Canonical company page."
+    },
+    "celestica": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://corporate.celestica.com/investor-relations",
+      "evidence": "Celestica investor relations; publicly listed on the NYSE and TSX."
+    },
+    "cerebras": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-announces-closing-initial-public-offering",
+      "evidence": "Cerebras announced that its Class A shares began trading on Nasdaq as CBRS on 14 May 2026."
+    },
+    "ciena": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://investor.ciena.com/",
+      "evidence": "Ciena investor relations; publicly listed."
+    },
+    "continental": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://www.continental.com/en/investors/",
+      "evidence": "Continental investor relations; publicly listed."
+    },
+    "coreweave": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://investors.coreweave.com/overview/default.aspx",
+      "evidence": "CoreWeave investor relations says the company listed on Nasdaq as CRWV in March 2025."
+    },
+    "danfoss": {
+      "tag": "large-established",
+      "field": "power electronics and energy",
+      "source": "https://www.danfoss.com/en/about-danfoss/",
+      "evidence": "Danfoss company page describes a long-established engineering group."
+    },
+    "ecolab coolit": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://investor.ecolab.com/",
+      "evidence": "Ecolab investor relations; CoolIT roles are posted on Ecolab's Workday board."
+    },
+    "equinix": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://investor.equinix.com/",
+      "evidence": "Equinix investor relations; publicly listed."
+    },
+    "ericsson": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://www.ericsson.com/en/investors",
+      "evidence": "Ericsson investor relations; publicly listed."
+    },
+    "flex": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://investors.flex.com/",
+      "evidence": "Flex investor relations; publicly listed."
+    },
+    "formlabs": {
+      "tag": "established-mid-size",
+      "field": "",
+      "source": "https://formlabs.com/company/",
+      "evidence": "Formlabs company page."
+    },
+    "graphcore": {
+      "tag": "established-mid-size",
+      "field": "semiconductors",
+      "source": "https://www.graphcore.ai/posts/graphcore-joins-softbank-group-to-build-next-generation-of-ai-compute",
+      "evidence": "Graphcore announced it is a wholly owned SoftBank subsidiary and continues under the Graphcore name."
+    },
+    "hitachi": {
+      "tag": "large-established",
+      "field": "power electronics and energy",
+      "source": "https://www.hitachi.com/IR-e/",
+      "evidence": "Hitachi investor relations; publicly listed."
+    },
+    "hut 8": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://hut8.com/investors",
+      "evidence": "Hut 8 investor relations; publicly listed."
+    },
+    "hyliion": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://investors.hyliion.com/",
+      "evidence": "Hyliion investor relations; publicly listed."
+    },
+    "ionq": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://investors.ionq.com/",
+      "evidence": "IonQ investor relations; publicly listed."
+    },
+    "lucid motors": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://ir.lucidmotors.com/",
+      "evidence": "Lucid Group investor relations; publicly listed."
+    },
+    "nebius": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://nebius.com/investor-hub",
+      "evidence": "Nebius investor hub lists the company as NASDAQ: NBIS."
+    },
+    "nvent": {
+      "tag": "large-established",
+      "field": "AI and data center cooling",
+      "source": "https://investors.nvent.com/",
+      "evidence": "nVent investor relations; publicly listed."
+    },
+    "nvidia": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://investor.nvidia.com/",
+      "evidence": "NVIDIA investor relations; publicly listed."
+    },
+    "nxp": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://investors.nxp.com/",
+      "evidence": "NXP investor relations; publicly listed."
+    },
+    "oklo": {
+      "tag": "large-established",
+      "field": "power electronics and energy",
+      "source": "https://oklo.com/investors",
+      "evidence": "Oklo investor relations; publicly listed."
+    },
+    "philips": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://www.philips.com/a-w/about/investor-relations.html",
+      "evidence": "Philips investor relations; publicly listed."
+    },
+    "planet": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://investors.planet.com/",
+      "evidence": "Planet Labs investor relations; publicly listed."
+    },
+    "polestar": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://investors.polestar.com/",
+      "evidence": "Polestar investor relations; publicly listed."
+    },
+    "relativity space": {
+      "tag": "established-mid-size",
+      "field": "aerospace",
+      "source": "https://www.relativityspace.com/about",
+      "evidence": "Relativity Space says it has grown into a team of 2,000 and remains privately held."
+    },
+    "rocket lab": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://investors.rocketlabusa.com/",
+      "evidence": "Rocket Lab investor relations; publicly listed."
+    },
+    "rolls royce": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://www.rolls-royce.com/investors.aspx",
+      "evidence": "Rolls-Royce investor relations; publicly listed."
+    },
+    "rtx pratt and whitney": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://investors.rtx.com/",
+      "evidence": "RTX investor relations; publicly listed."
+    },
+    "samsara": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://investors.samsara.com/",
+      "evidence": "Samsara investor relations; publicly listed."
+    },
+    "ses ai": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://investors.ses.ai/",
+      "evidence": "SES AI investor relations; publicly listed."
+    },
+    "solid power": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://www.solidpowerbattery.com/investor-relations/default.aspx",
+      "evidence": "Solid Power investor relations; publicly listed."
+    },
+    "spacex": {
+      "tag": "large-established",
+      "field": "aerospace",
+      "source": "https://www.spacex.com/",
+      "evidence": "SpaceX company site; long-established large private aerospace company."
+    },
+    "vestas": {
+      "tag": "large-established",
+      "field": "power electronics and energy",
+      "source": "https://www.vestas.com/en/investor",
+      "evidence": "Vestas investor relations; publicly listed."
+    },
+    "volvo cars": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://investors.volvocars.com/",
+      "evidence": "Volvo Cars investor relations; publicly listed."
+    },
+    "volvo group": {
+      "tag": "large-established",
+      "field": "EV and batteries",
+      "source": "https://www.volvogroup.com/en/investors.html",
+      "evidence": "Volvo Group investor relations; publicly listed."
+    },
+    "waymo": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://waymo.com/",
+      "evidence": "Waymo is an Alphabet company."
+    },
+    "wayve": {
+      "tag": "funded-growth",
+      "field": "",
+      "source": "https://wayve.ai/press/series-d/",
+      "evidence": "Wayve announced a Series D raise on 25 February 2026."
+    },
+    "western digital": {
+      "tag": "large-established",
+      "field": "semiconductors",
+      "source": "https://investor.wdc.com/",
+      "evidence": "Western Digital investor relations; publicly listed."
+    },
+    "zoox": {
+      "tag": "large-established",
+      "field": "",
+      "source": "https://zoox.com/",
+      "evidence": "Zoox is an Amazon company."
+    }
+  }
+}

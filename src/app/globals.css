@@ -1,0 +1,156 @@
+:root {
+  --bg: #10140f;
+  --bg-2: #181e17;
+  --card: #1e261c;
+  --line: #31402c;
+  --text: #eef3ea;
+  --muted: #a8b5a2;
+  --accent: #d9783a;
+  --accent-2: #f0b27a;
+  --good: #8fbf6a;
+  --warn: #e0b15a;
+  --bad: #d36b5a;
+  --new: #7ec8c3;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+body {
+  font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+a { color: var(--accent-2); }
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  background: var(--accent);
+  color: #1a120c;
+  border: 0;
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  cursor: pointer;
+  font-weight: 650;
+}
+button.secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+button:disabled { opacity: 0.55; cursor: wait; }
+input, select, textarea {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+}
+textarea { min-height: 90px; resize: vertical; }
+
+.app { max-width: 1180px; margin: 0 auto; padding: 1rem 1rem 5.5rem; }
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+.brand h1 { margin: 0; font-size: 1.45rem; }
+.brand p { margin: 0.25rem 0 0; color: var(--muted); }
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.8rem 0 1rem;
+}
+.nav button {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+.nav button.active { background: var(--accent); color: #1a120c; border-color: var(--accent); }
+.stats, .grid { display: grid; gap: 0.75rem; }
+.stats { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 1rem; }
+.stat, .card, .job {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.9rem;
+}
+.stat b { display: block; font-size: 1.3rem; }
+.stat span, .muted { color: var(--muted); }
+.job { display: grid; gap: 0.55rem; margin-bottom: 0.75rem; }
+.job header { display: flex; justify-content: space-between; gap: 0.75rem; align-items: flex-start; }
+.fit {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  background: #3a2a1c;
+  color: var(--accent-2);
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  font-weight: 700;
+}
+.job h2 { margin: 0; font-size: 1.05rem; }
+.pills { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.pill {
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.78rem;
+  background: #273224;
+  color: var(--muted);
+}
+.pill.new { background: #1d3d3b; color: var(--new); }
+.pill.boston { background: #3a2a1c; color: var(--accent-2); }
+.pill.good { color: var(--good); }
+.pill.warn { color: var(--warn); }
+.actions { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.row { display: grid; gap: 0.75rem; grid-template-columns: 1fr 1fr; }
+.filters { display: grid; gap: 0.6rem; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 0.75rem; }
+.filters label { display: grid; gap: 0.25rem; font-size: 0.85rem; color: var(--muted); }
+.pager { display: flex; gap: 0.5rem; align-items: center; margin: 0.75rem 0; }
+@media (max-width: 800px) {
+  .filters { grid-template-columns: 1fr 1fr; }
+}
+.stack { display: grid; gap: 0.75rem; }
+.kit {
+  background: var(--bg-2);
+  border-radius: 12px;
+  padding: 0.75rem;
+  white-space: pre-wrap;
+}
+.health { display: grid; gap: 0.4rem; }
+.health div { display: flex; justify-content: space-between; gap: 0.5rem; font-size: 0.9rem; }
+.ok { color: var(--good); }
+.fail { color: var(--bad); }
+.timeline { display: grid; gap: 0.6rem; }
+.bar {
+  height: 10px;
+  background: #2a3327;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.bar > span { display: block; height: 100%; background: var(--accent); }
+.mobile-nav {
+  display: none;
+}
+@media (max-width: 800px) {
+  .stats, .row { grid-template-columns: 1fr 1fr; }
+  .top { flex-direction: column; }
+  .nav { display: none; }
+  .mobile-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    background: #141a13;
+    border-top: 1px solid var(--line);
+    padding: 0.4rem;
+    gap: 0.3rem;
+  }
+  .mobile-nav button { padding: 0.55rem 0.2rem; font-size: 0.78rem; }
+}
+@media (max-width: 520px) {
+  .row { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; }
+}
