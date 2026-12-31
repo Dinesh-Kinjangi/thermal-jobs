@@ -125,7 +125,7 @@ export default function HomePage() {
   }
 
   async function loadJobs(nextRegion: Region) {
-    const res = await fetch("/data/jobs.json", { cache: "no-store" });
+    const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/data/jobs.json`, { cache: "no-store" });
     if (!res.ok) throw new Error("Could not load jobs");
     const snap = (await res.json()) as StaticSnapshot;
     setSnapshot(snap);

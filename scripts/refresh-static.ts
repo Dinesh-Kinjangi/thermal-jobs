@@ -2,9 +2,14 @@ import fs from "node:fs";
 import path from "node:path";
 import { buildSnapshot, type CachedJob, type StaticSnapshot } from "../src/lib/snapshot";
 
-const PREVIOUS_URL = "https://jobs.flowagents.dev/data/jobs.json";
+const PREVIOUS_URL = "https://dinesh-kinjangi.github.io/thermal-jobs/data/jobs.json";
 
 async function loadPrevious(): Promise<CachedJob[]> {
+  const local = path.join(process.cwd(), "public", "data", "jobs.json");
+  try {
+    const d = JSON.parse(fs.readFileSync(local, "utf8")) as StaticSnapshot;
+    if (Array.isArray(d.jobs) && d.jobs.length) return d.jobs;
+  } catch {}
   try {
     const res = await fetch(PREVIOUS_URL, {
       headers: { Accept: "application/json" },
