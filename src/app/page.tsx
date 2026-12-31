@@ -95,6 +95,7 @@ export default function HomePage() {
   const [country, setCountry] = useState("all");
   const [stateFilter, setStateFilter] = useState("all");
   const [remoteOnly, setRemoteOnly] = useState(false);
+  const [thermalOnly, setThermalOnly] = useState(true);
   const [stabilityFilter, setStabilityFilter] = useState<StabilityTag | "all">("all");
   const [page, setPage] = useState(0);
   const [selected, setSelected] = useState<Record<string, boolean>>({});
@@ -184,10 +185,11 @@ export default function HomePage() {
       if (country !== "all" && job.country !== country) return false;
       if (stateFilter !== "all" && job.state !== stateFilter) return false;
       if (remoteOnly && !job.remote) return false;
+      if (thermalOnly && job.tags.includes("Adjacent mechanical")) return false;
       if (stabilityFilter !== "all" && job.stability.tag !== stabilityFilter) return false;
       return true;
     });
-  }, [data, tracking, country, stateFilter, remoteOnly, stabilityFilter, view]);
+  }, [data, tracking, country, stateFilter, remoteOnly, thermalOnly, stabilityFilter, view]);
 
   const countries = useMemo(() => {
     return [...new Set((data?.queue || []).map((job) => job.country).filter(Boolean))].sort();
@@ -371,6 +373,7 @@ export default function HomePage() {
                 </label>
               </div>
               <div className="actions" style={{ marginBottom: "0.75rem" }}>
+                <label><input type="checkbox" checked={thermalOnly} onChange={(e) => { setThermalOnly(e.target.checked); setPage(0); }} /> Thermal roles only</label>
                 <label><input type="checkbox" checked={remoteOnly} onChange={(e) => { setRemoteOnly(e.target.checked); setPage(0); }} /> Remote or hybrid only</label>
                 <label>
                   <input

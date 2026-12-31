@@ -124,7 +124,7 @@ export function matchesInclude(job: RawJob, keywords: string[]): boolean {
     return false;
   }
   const mechanicalTitle = /\b(mechanical|hardware|packaging|data ?cent(?:er|re)|cooling)\b/i.test(job.title);
-  const thermalCore = /\b(thermal|liquid cooling|cold plate|heat sink|electronics cooling|heat transfer|cfd|cooling)\b/i.test(description);
+  const thermalCore = /\b(liquid[- ]cooling|cold plates?|heat sinks?|heatsinks?|electronics cooling|immersion cooling|vapou?r chambers?|heat pipes?|thermal management|thermal design|conjugate heat|two-phase)\b/i.test(description);
   if (mechanicalTitle && thermalCore) return true;
   if (/\bdata ?cent(?:er|re).*(mechanical|cooling|facilit)/i.test(job.title) && /\b(cooling|liquid cooling)\b/.test(description)) {
     return true;
@@ -226,7 +226,7 @@ export function scoreJob(job: RawJob): { score: number; reasons: string[]; tags:
     tags.push("Staff / Principal");
   }
   if (/\b(mechanical|hardware)\b/.test(title) && !TITLE_THERMAL.test(job.title)) {
-    score -= 6;
+    score -= 22;
     tags.push("Adjacent mechanical");
   }
   if (/\b([5-8])\+?\s*(?:\+|to|-)?\s*(?:years|yrs)\b/.test(text) || /\b(?:five|six|seven|eight)\+?\s+years\b/.test(text)) {

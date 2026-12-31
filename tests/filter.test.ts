@@ -40,6 +40,7 @@ test("matches thermal titles and skips unrelated software roles", () => {
   assert.equal(matchesInclude(job({ title: "Staff Software Engineer", description: "Build APIs." }), DEFAULT_INCLUDE), false);
   assert.equal(matchesInclude(job({ title: "Lunar Engineer", description: "Vast builds space stations with thermal control systems." }), DEFAULT_INCLUDE), false);
   assert.equal(matchesInclude(job({ title: "Senior Mechanical Engineer", description: "Own thermal design and liquid cooling for GPU racks." }), DEFAULT_INCLUDE), true);
+  assert.equal(matchesInclude(job({ title: "Mechanical Engineer", description: "Design sheet metal enclosures and collaborate with thermal teams." }), DEFAULT_INCLUDE), false);
   assert.equal(matchesInclude(job({ title: "HVAC Engineer", description: "Building services and office HVAC." }), DEFAULT_INCLUDE), false);
 });
 
