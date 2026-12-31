@@ -18,12 +18,13 @@ git push -q -f https://github.com/Dinesh-Kinjangi/thermal-jobs.git gh-pages
 SITE_TMP=$(mktemp -d)
 trap 'rm -rf "$SITE_TMP"' EXIT
 git clone -q --depth 1 -b gh-pages https://github.com/Dinesh-Kinjangi/drkinjangi.github.io.git "$SITE_TMP"
+touch "$SITE_TMP/.nojekyll"
 rm -rf "$SITE_TMP/thermal-jobs"
 mkdir -p "$SITE_TMP/thermal-jobs"
 cp -R . "$SITE_TMP/thermal-jobs/"
 rm -rf "$SITE_TMP/thermal-jobs/.git"
 cd "$SITE_TMP"
-git add -A thermal-jobs
+git add -A .nojekyll thermal-jobs
 if ! git diff --cached --quiet; then
   git -c user.name="Dinesh-Kinjangi" -c user.email="Dinesh-Kinjangi@users.noreply.github.com" commit -qm "Update thermal-jobs $(date -u +%Y-%m-%dT%H:%MZ)"
   git push -q origin gh-pages
