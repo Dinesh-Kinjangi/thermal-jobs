@@ -712,7 +712,8 @@ function JobCard({
       <p className="muted">{job.sponsorship.detail} {job.sponsorship.sourceUrl ? <a href={job.sponsorship.sourceUrl} target="_blank" rel="noreferrer">Visa source</a> : null}</p>
       <p className="muted">{job.stability.evidence} {job.stability.sourceUrl ? <a href={job.stability.sourceUrl} target="_blank" rel="noreferrer">Stability source</a> : null}</p>
       <div className="actions">
-        {/^https?:\/\//i.test(job.applyUrl) ? <a href={job.applyUrl} target="_blank" rel="noreferrer"><button>Apply on employer site</button></a> : null}
+        {/^https?:\/\//i.test(job.applyUrl) ? <a className="btn" href={job.applyUrl} target="_blank" rel="noreferrer">Apply on employer site</a> : null}
+        {/^https?:\/\//i.test(job.applyUrl) ? <button className="secondary" onClick={() => navigator.clipboard?.writeText(job.applyUrl)}>Copy URL</button> : null}
         <button className="secondary" onClick={() => onKit(job)}>Application kit</button>
         {batch ? <button className="secondary" onClick={() => onStatus(job, "applied")}>Applied</button> : null}
         {batch ? <button className="secondary" onClick={() => onStatus(job, "skipped")}>Skip</button> : null}

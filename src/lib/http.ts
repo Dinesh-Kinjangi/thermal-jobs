@@ -87,6 +87,8 @@ export async function fetchText(
       const body = await res.text();
       if (res.status === 429 || res.status === 503 || res.status === 502) {
         lastError = `HTTP ${res.status}`;
+        const host = hostOf(url);
+        hostGapMs.set(host, Math.min(Math.round(gapFor(host) * 1.5), 6000));
         if (attempt === retries) break;
         await sleep(retryDelay(attempt, res.headers.get("retry-after")));
         continue;

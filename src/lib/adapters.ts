@@ -8,7 +8,14 @@ function job(partial: Omit<RawJob, "description"> & { description?: string }): R
 }
 
 function decodeXml(value: string): string {
-  return value.replace(/<!\[CDATA\[|\]\]>/g, "").trim();
+  return value
+    .replace(/<!\[CDATA\[|\]\]>/g, "")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, "\"")
+    .replace(/&#39;/g, "'")
+    .trim();
 }
 
 function assertSourceTarget(source: SourceConfig) {
