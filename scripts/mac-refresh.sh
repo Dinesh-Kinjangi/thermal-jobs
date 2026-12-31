@@ -7,6 +7,8 @@ cd "$(dirname "$0")/.."
 npm run -s refresh
 npm run -s build
 touch out/.nojekyll
+mv out/_next out/assets_next
+node -e 'const fs=require("fs"),path=require("path");function walk(d){for(const f of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,f.name);if(f.isDirectory())walk(p);else if(/\.(html|js|css|txt)$/.test(f.name))fs.writeFileSync(p,fs.readFileSync(p,"utf8").replaceAll("/_next/","/assets_next/"))}}walk("out")'
 cd out
 rm -rf .git
 git init -q -b gh-pages
